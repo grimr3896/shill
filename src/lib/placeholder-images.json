@@ -1,0 +1,64 @@
+{
+  "placeholderImages": [
+    {
+      "id": "hero-bg",
+      "description": "Somali Flag Monument (Daljirka)",
+      "imageUrl": "/IMAGES/Somalia daljirka.jpg",
+      "imageHint": "Somalia national symbol"
+    },
+    {
+      "id": "national-progress",
+      "description": "Financial Growth & Market Success Visualization",
+      "imageUrl": "/IMAGES/Financial Growth & Market Success Visualization.jpg",
+      "imageHint": "financial growth"
+    },
+    {
+      "id": "infrastructure",
+      "description": "Time is Money Concept",
+      "imageUrl": "/IMAGES/Time = Money.jpg",
+      "imageHint": "time management"
+    },
+    {
+      "id": "energy",
+      "description": "Online Income Generation Guide",
+      "imageUrl": "/IMAGES/10 Quick Steps How to Make 20$ Per Day Online.jpg",
+      "imageHint": "online earning"
+    },
+    {
+      "id": "agriculture",
+      "description": "Business and Technology",
+      "imageUrl": "/IMAGES/download (7).jpg",
+      "imageHint": "business tech"
+    },
+    {
+      "id": "transportation",
+      "description": "Abstract Business Concept",
+      "imageUrl": "/IMAGES/download (6).jpg",
+      "imageHint": "business abstract"
+    },
+    {
+      "id": "process-visual",
+      "description": "Financial Growth & Market Success",
+      "imageUrl": "/IMAGES/Financial Growth & Market Success Visualization.jpg",
+      "imageHint": "market success"
+    },
+    {
+      "id": "trust-visual",
+      "description": "Somali Flag Monument",
+      "imageUrl": "/IMAGES/Somalia daljirka.jpg",
+      "imageHint": "national trust"
+    },
+    {
+      "id": "mobile-payment",
+      "description": "Time is Money",
+      "imageUrl": "/IMAGES/Time = Money.jpg",
+      "imageHint": "time value"
+    },
+    {
+      "id": "compliance-seal",
+      "description": "Online Income Generation",
+      "imageUrl": "/IMAGES/10 Quick Steps How to Make 20$ Per Day Online.jpg",
+      "imageHint": "compliance"
+    }
+  ]
+}
